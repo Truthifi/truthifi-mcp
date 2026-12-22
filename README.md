@@ -18,6 +18,8 @@ It can't move money or place trades at your bank or brokerage.</p>
 <a href="https://mcpservers.org/servers/truthifi/truthifi-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-truthifi-truthifi-mcp-4eb045f7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-truthifi-truthifi-mcp-4eb045f7)
+
 Truthifi is the financial hub for families, advisors and AI agents: one verified household record they work on together, shared only on the household's terms. This MCP server brings that record into your AI assistant: accounts, activity, holdings, fees, performance, cash flow, the advisors on your accounts, financial diagnostics, and your **Truthifi Score** with the findings behind it, from 18,000+ supported institutions (through data partners; available data varies by institution). So your AI acts on what's real, not what's reported.
 
 This repository holds **documentation, client configuration and agent skills only**. The server is hosted by Truthifi at `https://api.truthifi.com/mcp`; there is nothing to build or run.
